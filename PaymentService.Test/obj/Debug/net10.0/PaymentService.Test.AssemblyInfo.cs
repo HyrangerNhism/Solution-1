@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PaymentService.Test")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+156d4aad162020156b4eeb94b1bcc059667bb696")]
 [assembly: System.Reflection.AssemblyProductAttribute("PaymentService.Test")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PaymentService.Test")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
