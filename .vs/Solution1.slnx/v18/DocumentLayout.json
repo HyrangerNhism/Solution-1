@@ -1,0 +1,122 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\nguye\\source\\repos\\Solution1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{87108F33-61FE-4E08-A2CD-E8C4620B057B}|ProductService.Test\\ProductService.Test.csproj|c:\\users\\nguye\\source\\repos\\solution1\\productservice.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87108F33-61FE-4E08-A2CD-E8C4620B057B}|ProductService.Test\\ProductService.Test.csproj|solutionrelative:productservice.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B055164E-2339-4FA4-9DCF-D4724182C170}|ProductService.Api\\ProductService.Api.csproj|c:\\users\\nguye\\source\\repos\\solution1\\productservice.api\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B055164E-2339-4FA4-9DCF-D4724182C170}|ProductService.Api\\ProductService.Api.csproj|solutionrelative:productservice.api\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E246FC7E-D9D6-4950-88E7-1BC706CD3030}|PricingService.Test\\PricingService.Test.csproj|c:\\users\\nguye\\source\\repos\\solution1\\pricingservice.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E246FC7E-D9D6-4950-88E7-1BC706CD3030}|PricingService.Test\\PricingService.Test.csproj|solutionrelative:pricingservice.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ACB3754C-8758-4A90-8C4F-4121BFB41279}|PricingService.Api\\PricingService.Api.csproj|c:\\users\\nguye\\source\\repos\\solution1\\pricingservice.api\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ACB3754C-8758-4A90-8C4F-4121BFB41279}|PricingService.Api\\PricingService.Api.csproj|solutionrelative:pricingservice.api\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EEC3C7E7-48D0-4BD8-8702-349AACC4B43A}|PaymentService.Test\\PaymentService.Test.csproj|c:\\users\\nguye\\source\\repos\\solution1\\paymentservice.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EEC3C7E7-48D0-4BD8-8702-349AACC4B43A}|PaymentService.Test\\PaymentService.Test.csproj|solutionrelative:paymentservice.test\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF0DFBC5-4BBA-4128-8531-BF121FE43640}|PaymentService.Api\\PaymentService.Api.csproj|c:\\users\\nguye\\source\\repos\\solution1\\paymentservice.api\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EF0DFBC5-4BBA-4128-8531-BF121FE43640}|PaymentService.Api\\PaymentService.Api.csproj|solutionrelative:paymentservice.api\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\source\\repos\\Solution1\\ProductService.Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "ProductService.Test\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\nguye\\source\\repos\\Solution1\\ProductService.Test\\UnitTest1.cs",
+              "RelativeToolTip": "ProductService.Test\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T08:23:39.147Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\source\\repos\\Solution1\\ProductService.Api\\Class1.cs",
+              "RelativeDocumentMoniker": "ProductService.Api\\Class1.cs",
+              "ToolTip": "C:\\Users\\nguye\\source\\repos\\Solution1\\ProductService.Api\\Class1.cs",
+              "RelativeToolTip": "ProductService.Api\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T08:23:22.097Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\source\\repos\\Solution1\\PricingService.Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "PricingService.Test\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\nguye\\source\\repos\\Solution1\\PricingService.Test\\UnitTest1.cs",
+              "RelativeToolTip": "PricingService.Test\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T08:20:58.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\source\\repos\\Solution1\\PricingService.Api\\Class1.cs",
+              "RelativeDocumentMoniker": "PricingService.Api\\Class1.cs",
+              "ToolTip": "C:\\Users\\nguye\\source\\repos\\Solution1\\PricingService.Api\\Class1.cs",
+              "RelativeToolTip": "PricingService.Api\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T08:20:33.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\source\\repos\\Solution1\\PaymentService.Test\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "PaymentService.Test\\UnitTest1.cs",
+              "ToolTip": "C:\\Users\\nguye\\source\\repos\\Solution1\\PaymentService.Test\\UnitTest1.cs",
+              "RelativeToolTip": "PaymentService.Test\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T08:16:57.071Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Class1.cs",
+              "DocumentMoniker": "C:\\Users\\nguye\\source\\repos\\Solution1\\PaymentService.Api\\Class1.cs",
+              "RelativeDocumentMoniker": "PaymentService.Api\\Class1.cs",
+              "ToolTip": "C:\\Users\\nguye\\source\\repos\\Solution1\\PaymentService.Api\\Class1.cs",
+              "RelativeToolTip": "PaymentService.Api\\Class1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-03T08:16:24.446Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
