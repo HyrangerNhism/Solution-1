@@ -1,0 +1,8 @@
+C:\Users\PM\source\repos\Solution1\PricingService\obj\Debug\net8.0\PricingService.csproj.AssemblyReference.cache
+C:\Users\PM\source\repos\Solution1\PricingService\obj\Debug\net8.0\PricingService.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PM\source\repos\Solution1\PricingService\obj\Debug\net8.0\PricingService.AssemblyInfoInputs.cache
+C:\Users\PM\source\repos\Solution1\PricingService\obj\Debug\net8.0\PricingService.AssemblyInfo.cs
+C:\Users\PM\source\repos\Solution1\PricingService\obj\Debug\net8.0\PricingService.csproj.CoreCompileInputs.cache
+C:\Users\PM\source\repos\Solution1\PricingService\obj\Debug\net8.0\PricingService.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\PM\source\repos\Solution1\PricingService\obj\Debug\net8.0\PricingService.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\PM\source\repos\Solution1\PricingService\obj\Debug\net8.0\PricingService.sourcelink.json

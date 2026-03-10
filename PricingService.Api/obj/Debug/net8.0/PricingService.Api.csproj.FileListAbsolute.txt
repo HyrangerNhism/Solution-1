@@ -1,0 +1,13 @@
+C:\Users\PM\source\repos\Solution1\PricingService.Api\bin\Debug\net8.0\PricingService.Api.deps.json
+C:\Users\PM\source\repos\Solution1\PricingService.Api\bin\Debug\net8.0\PricingService.Api.dll
+C:\Users\PM\source\repos\Solution1\PricingService.Api\bin\Debug\net8.0\PricingService.Api.pdb
+C:\Users\PM\source\repos\Solution1\PricingService.Api\obj\Debug\net8.0\PricingService.Api.csproj.AssemblyReference.cache
+C:\Users\PM\source\repos\Solution1\PricingService.Api\obj\Debug\net8.0\PricingService.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\PM\source\repos\Solution1\PricingService.Api\obj\Debug\net8.0\PricingService.Api.AssemblyInfoInputs.cache
+C:\Users\PM\source\repos\Solution1\PricingService.Api\obj\Debug\net8.0\PricingService.Api.AssemblyInfo.cs
+C:\Users\PM\source\repos\Solution1\PricingService.Api\obj\Debug\net8.0\PricingService.Api.csproj.CoreCompileInputs.cache
+C:\Users\PM\source\repos\Solution1\PricingService.Api\obj\Debug\net8.0\PricingService.Api.sourcelink.json
+C:\Users\PM\source\repos\Solution1\PricingService.Api\obj\Debug\net8.0\PricingService.Api.dll
+C:\Users\PM\source\repos\Solution1\PricingService.Api\obj\Debug\net8.0\refint\PricingService.Api.dll
+C:\Users\PM\source\repos\Solution1\PricingService.Api\obj\Debug\net8.0\PricingService.Api.pdb
+C:\Users\PM\source\repos\Solution1\PricingService.Api\obj\Debug\net8.0\ref\PricingService.Api.dll
