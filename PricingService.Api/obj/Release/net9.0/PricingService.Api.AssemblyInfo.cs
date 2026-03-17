@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("PricingService.Api")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1501c7f5a3a336d91345a9902801d1d4ea848eba")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7d8a243f5d720663e2ce24eab7c4a94fd1b63a63")]
 [assembly: System.Reflection.AssemblyProductAttribute("PricingService.Api")]
 [assembly: System.Reflection.AssemblyTitleAttribute("PricingService.Api")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

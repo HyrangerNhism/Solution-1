@@ -1,6 +1,11 @@
 {
   "ExpandedNodes": [
-    ""
+    "\\ChatService\\Listeners",
+    "\\ChatService\\Messaging",
+    "\\ChatService\\obj",
+    "\\ChatService\\Properties",
+    "\\DashboardService.Test\\bin",
+    "\\DashboardService.Test\\obj"
   ],
   "PreviewInSolutionExplorer": false
 }
