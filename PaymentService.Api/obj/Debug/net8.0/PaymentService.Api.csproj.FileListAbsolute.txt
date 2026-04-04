@@ -1,0 +1,13 @@
+C:\Users\yummt\source\repos\Solution1\PaymentService.Api\bin\Debug\net8.0\PaymentService.Api.deps.json
+C:\Users\yummt\source\repos\Solution1\PaymentService.Api\bin\Debug\net8.0\PaymentService.Api.dll
+C:\Users\yummt\source\repos\Solution1\PaymentService.Api\bin\Debug\net8.0\PaymentService.Api.pdb
+C:\Users\yummt\source\repos\Solution1\PaymentService.Api\obj\Debug\net8.0\PaymentService.Api.csproj.AssemblyReference.cache
+C:\Users\yummt\source\repos\Solution1\PaymentService.Api\obj\Debug\net8.0\PaymentService.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yummt\source\repos\Solution1\PaymentService.Api\obj\Debug\net8.0\PaymentService.Api.AssemblyInfoInputs.cache
+C:\Users\yummt\source\repos\Solution1\PaymentService.Api\obj\Debug\net8.0\PaymentService.Api.AssemblyInfo.cs
+C:\Users\yummt\source\repos\Solution1\PaymentService.Api\obj\Debug\net8.0\PaymentService.Api.csproj.CoreCompileInputs.cache
+C:\Users\yummt\source\repos\Solution1\PaymentService.Api\obj\Debug\net8.0\PaymentService.Api.sourcelink.json
+C:\Users\yummt\source\repos\Solution1\PaymentService.Api\obj\Debug\net8.0\PaymentService.Api.dll
+C:\Users\yummt\source\repos\Solution1\PaymentService.Api\obj\Debug\net8.0\refint\PaymentService.Api.dll
+C:\Users\yummt\source\repos\Solution1\PaymentService.Api\obj\Debug\net8.0\PaymentService.Api.pdb
+C:\Users\yummt\source\repos\Solution1\PaymentService.Api\obj\Debug\net8.0\ref\PaymentService.Api.dll

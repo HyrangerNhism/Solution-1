@@ -1,0 +1,8 @@
+C:\Users\yummt\source\repos\Solution1\ProductService.Test\bin\Debug\net8.0\.msCoverageSourceRootsMapping_ProductService.Test
+C:\Users\yummt\source\repos\Solution1\ProductService.Test\obj\Debug\net8.0\ProductService.Test.csproj.AssemblyReference.cache
+C:\Users\yummt\source\repos\Solution1\ProductService.Test\obj\Debug\net8.0\MvcTestingAppManifest.json
+C:\Users\yummt\source\repos\Solution1\ProductService.Test\obj\Debug\net8.0\ProductService.Test.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yummt\source\repos\Solution1\ProductService.Test\obj\Debug\net8.0\ProductService.Test.AssemblyInfoInputs.cache
+C:\Users\yummt\source\repos\Solution1\ProductService.Test\obj\Debug\net8.0\ProductService.Test.AssemblyInfo.cs
+C:\Users\yummt\source\repos\Solution1\ProductService.Test\obj\Debug\net8.0\ProductService.Test.csproj.CoreCompileInputs.cache
+C:\Users\yummt\source\repos\Solution1\ProductService.Test\obj\Debug\net8.0\ProductService.Test.sourcelink.json

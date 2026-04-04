@@ -15,7 +15,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("AgentPortalApiGateway")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b6dc42601d116a77a559f82cdeaece18f5f6ed98")]
 [assembly: System.Reflection.AssemblyProductAttribute("AgentPortalApiGateway")]
 [assembly: System.Reflection.AssemblyTitleAttribute("AgentPortalApiGateway")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

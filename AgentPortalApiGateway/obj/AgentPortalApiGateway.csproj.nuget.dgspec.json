@@ -50,17 +50,21 @@
         "net8.0": {
           "targetAlias": "net8.0",
           "dependencies": {
+            "Marten": {
+              "target": "Package",
+              "version": "[8.28.0, )"
+            },
             "Microsoft.AspNetCore.Authentication.JwtBearer": {
               "target": "Package",
               "version": "[8.0.6, )"
             },
             "Microsoft.AspNetCore.Mvc.NewtonsoftJson": {
               "target": "Package",
-              "version": "[8.0.6, )"
+              "version": "[8.0.22, )"
             },
             "Ocelot": {
               "target": "Package",
-              "version": "[23.3.3, )"
+              "version": "[24.1.0, )"
             },
             "Ocelot.Cache.CacheManager": {
               "target": "Package",
@@ -72,7 +76,7 @@
             },
             "Steeltoe.Discovery.Eureka": {
               "target": "Package",
-              "version": "[3.2.7, )"
+              "version": "[3.3.0, )"
             },
             "System.IdentityModel.Tokens.Jwt": {
               "target": "Package",

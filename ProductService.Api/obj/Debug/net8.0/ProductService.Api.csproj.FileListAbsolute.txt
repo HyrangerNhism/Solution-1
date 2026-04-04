@@ -1,0 +1,13 @@
+C:\Users\yummt\source\repos\Solution1\ProductService.Api\bin\Debug\net8.0\ProductService.Api.deps.json
+C:\Users\yummt\source\repos\Solution1\ProductService.Api\bin\Debug\net8.0\ProductService.Api.dll
+C:\Users\yummt\source\repos\Solution1\ProductService.Api\bin\Debug\net8.0\ProductService.Api.pdb
+C:\Users\yummt\source\repos\Solution1\ProductService.Api\obj\Debug\net8.0\ProductService.Api.csproj.AssemblyReference.cache
+C:\Users\yummt\source\repos\Solution1\ProductService.Api\obj\Debug\net8.0\ProductService.Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\yummt\source\repos\Solution1\ProductService.Api\obj\Debug\net8.0\ProductService.Api.AssemblyInfoInputs.cache
+C:\Users\yummt\source\repos\Solution1\ProductService.Api\obj\Debug\net8.0\ProductService.Api.AssemblyInfo.cs
+C:\Users\yummt\source\repos\Solution1\ProductService.Api\obj\Debug\net8.0\ProductService.Api.csproj.CoreCompileInputs.cache
+C:\Users\yummt\source\repos\Solution1\ProductService.Api\obj\Debug\net8.0\ProductService.Api.sourcelink.json
+C:\Users\yummt\source\repos\Solution1\ProductService.Api\obj\Debug\net8.0\ProductService.Api.dll
+C:\Users\yummt\source\repos\Solution1\ProductService.Api\obj\Debug\net8.0\refint\ProductService.Api.dll
+C:\Users\yummt\source\repos\Solution1\ProductService.Api\obj\Debug\net8.0\ProductService.Api.pdb
+C:\Users\yummt\source\repos\Solution1\ProductService.Api\obj\Debug\net8.0\ref\ProductService.Api.dll
